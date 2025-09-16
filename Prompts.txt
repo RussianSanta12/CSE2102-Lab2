@@ -1,1 +1,22 @@
 
+1. Make java files for cheese, Greek, peparoni Gluten-free and vegan pizza implement them with the functions prepare(), bake(), cut(), box() then build a pizza factory that will run from the pizza store this all must follow the liskov principle
+    This generated all my files for the lab as in all the pizza types both factories and the pizza store and main file
+
+build a test file to assure all things work accross the pizza store
+    This generated some test cases as but did not include junit tests
+
+rebuild PizzaStoreTest with proper org junit tests
+    This recreated the test file to have junit tests for my file
+
+javac -cp .:libs/junit-4.13.2.jar:libs/hamcrest-core-1.3.jar c/PizzaStoreTest.java  
+
+  ^compiler for all the files for the test side of the functions
+
+java -cp .:libs/junit-4.13.2.jar:libs/hamcrest-core-1.3.jar:. org.junit.runner.JUnitCore c.PizzaStoreTest
+
+    ^runs the test 
+
+javac c/PizzaRunner.java
+java c.PizzaRunner
+
+    ^these two commands compile then run the actual pizzarunner/main file
